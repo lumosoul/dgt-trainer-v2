@@ -1,0 +1,12 @@
+{
+  "name": "dgt-adaptive-tests",
+  "private": true,
+  "type": "module",
+  "description": "Tests of DGT Адаптив (v2). Unit: node --test unit/ (no dependencies). E2E: npm i && node e2e/run.mjs",
+  "scripts": {
+    "unit": "node --test unit/"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
+}

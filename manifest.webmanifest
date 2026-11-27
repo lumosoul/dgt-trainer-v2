@@ -1,0 +1,18 @@
+{
+  "id": "dgt-adaptive",
+  "name": "DGT Адаптив",
+  "short_name": "DGT Адаптив",
+  "description": "Подготовка к теоретическому экзамену DGT (категория B, на английском): план под вашу дату и честный шанс сдать",
+  "lang": "ru",
+  "start_url": "./#today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111317",
+  "theme_color": "#111317",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
